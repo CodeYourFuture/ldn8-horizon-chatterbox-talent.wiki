@@ -60,3 +60,75 @@ Here is the outcome of the retrospectives from the LDN8-Horizon team.
 - Need more time to think about the categories above (2min too short).
 - Brain fried from a long day; more breaks would be useful.
 - Timing overran slightly; be more aware of time and putting a pin in conversations which could be had later.
+
+## 16/07
+
+### Review of Last Week's Actions
+
+*Testing*: 0/5
+- Felt blocked by other things (e.g. redux)
+- Weren't sure how to test
+
+**Josh giving a testing workshop next week to alleviate this**
+
+*Documentation*: 1/5
+- Felt like there were other priorities
+- Found some existing documentation which meant didn't need to document API
+- "not as sexy as code" <- true
+
+*Pairing*: 1/5
+- Many schedule conflicts which prevented effective pairing
+- Did have a couple large group-calls where some mobbing was done
+
+
+
+
+### Good Things
+
+> Things that have worked well, and we want to keep doing.
+
+- Good at reviewing/merging PRs
+- Quick feedback from client
+- Learnt a lot
+- Wrote a lot of code and closed off a lot of tickets
+- Managed to implement filter functionality successfully
+- Good group communication
+- Achieved the goal of implementing filtering
+
+### Pain Points
+
+> Things causing us toil and pain; we want less of these.
+
+- Some miscommunication about "who was working on what"
+- No data for sorting
+- Lack of access to the back-end
+- Lack of time during the week due to life
+- REEDDDDUUUUUXXXXX
+
+### Storm Clouds on the Horizon
+
+> Scary things we think will become issues in the future if we don't do something soon.
+
+- Lack of data for sorting (**planning to add dummy data to alleviate this**)
+- Mobile design (**some have ideas about which can help out**)
+- Where to store favourites
+
+### Possible Improvements
+
+> Ideas to alleviate pain points, dodge storm clouds, or improve our current process.
+
+- Go into the week with a plan of who does what (divide labor initially so not treading on toes)
+- Refactor the filter stuff so is easy to add things to in the future
+- Decide on meetings sooner (i.e. last week availabiltiy was posted, but we didn't actually organise anything to fit people's schdules)
+
+### Things we're going to do
+
+1. Go into the week with a plan (work labor decided upon during planning)
+2. Refactor filter functionality
+3. Josh give workshop on testing
+
+### Improvements for next week's retro
+
+> Ways that this retro didn't quite hit the mark for everyone, and what we're going to change alleviate that.
+
+- nothing, it was perfect ;) 
