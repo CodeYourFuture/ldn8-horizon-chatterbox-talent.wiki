@@ -132,3 +132,59 @@ Here is the outcome of the retrospectives from the LDN8-Horizon team.
 > Ways that this retro didn't quite hit the mark for everyone, and what we're going to change alleviate that.
 
 - nothing, it was perfect ;) 
+
+## 23/07
+
+### Review of Last Week's Actions
+
+1. *Planning in advance: 4/5
+- Going into the week knowing who would be doing what, and with availability for pair programming sessions already sorted made things much smoother. 
+
+2. *Refactoring filter*: 1/5
+- Other things took priority :(
+
+3. *Testing*: 1/5
+- Josh is a dumdum and didn't do the testing workshop
+- He did do it today though, so that's something 
+
+### Good Things
+
+> Things that have worked well, and we want to keep doing.
+
+- Pair programming
+- Plan going into the week of work delegation
+- Achieved sprint goal again!
+
+### Pain Points
+
+> Things causing us toil and pain; we want less of these.
+
+- Lots of bugs found; hard to solve
+- Async communication could be better; sometimes hard to know what everyone is working on
+
+### Storm Clouds on the Horizon
+
+> Scary things we think will become issues in the future if we don't do something soon.
+
+- Lack of testing
+- Refactoring could lead to breakages
+- Lack of documentation for work hand-over
+- Client response was lacking on review data
+- Scary presentation at the end of the week (internal demo)
+
+### Possible Improvements
+
+> Ideas to alleviate pain points, dodge storm clouds, or improve our current process.
+
+
+### Things we're going to do
+
+- Set aside work capacity for KEC (Keep Everything Current; bug fixes, improvements, documentation, etc)
+- Reaching out immediately when blocked; don't spent more than 15min alone on a problem without reaching out to someone, even if it's just rubber ducking
+- Add documentation in README
+
+### Improvements for next week's retro
+
+> Ways that this retro didn't quite hit the mark for everyone, and what we're going to change alleviate that.
+
+- nothing, it was perfect ;) 
